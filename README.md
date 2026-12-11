@@ -29,6 +29,7 @@ L07/
 ├── screenshots/
 │   ├── step04-nobel-excel.png                 # nobel.xlsx, ByCountry sheet
 │   ├── step07-countries-graph.png             # countries graph
+│   ├── step07-nobel-graph.png                 # Nobel graph
 │   ├── step11-token-tables.png                # token cost tables
 │   ├── step15-coordinator.png                 # coordinator terminal
 │   └── step15-session-a-remote-control.png    # session A in Chrome
@@ -65,7 +66,7 @@ The ByCountry sheet of `nobel.xlsx`:
 
 ### Step 7: two knowledge graphs
 
-We ran `/graphify .` in each folder and opened the countries graph in Chrome.
+We ran `/graphify .` in each folder and opened both graphs in Chrome.
 
 | Graph | Nodes | Edges | Communities |
 |---|--:|--:|--:|
@@ -75,6 +76,10 @@ We ran `/graphify .` in each folder and opened the countries graph in Chrome.
 The countries graph groups mainly by continent:
 
 ![Countries knowledge graph in Chrome: 506 nodes in seven colored communities](screenshots/step07-countries-graph.png)
+
+The Nobel graph is denser, with communities that mix countries, prizes and years:
+
+![Nobel knowledge graph in Chrome: 585 nodes in 50 colored communities](screenshots/step07-nobel-graph.png)
 
 ### Step 11: token cost
 
